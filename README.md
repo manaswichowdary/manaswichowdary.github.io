@@ -6,7 +6,7 @@
 
 I am Manaswi Makkena, a Computer Science senior at Arizona State University in Tempe, graduating in December 2026. I build AI and backend systems.
 
-I am an AI engineer at Mach-AI, where I ship AI features for sales leads. I was a software engineer intern at Endless Moments, where I built an HR platform, and at Neuramod, where I built a health logging app. At ASU I have worked as a TA for CSE 360, FSE 100 and ASU 101.
+I am an AI engineer intern at Mach-AI, where I ship AI features for sales leads. I was a software engineer intern at Endless Moments, where I built an HR platform, and at Neuramod, where I built a health logging app. At ASU I have worked as a TA for CSE 360, FSE 100 and ASU 101.
 
 On my own I build projects like Settle, a payments ledger, Cite, an AI answer checker, and Cloud Drift Guard, a cloud settings scanner.
 
